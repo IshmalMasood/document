@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>document</title>
+    </head>
+    <body>
+        
+        <script>
+            const maketea=new Promise((resolve, reject) => {
+                let waterBoiled=true;
+
+                if(waterBoiled){
+                    resolve("Water is boiled, you can make tea now.");
+                } else {
+                    reject("Water is not boiled, cannot make tea.");
+                }
+            });
+
+            maketea.then((message) => {
+                console.log(message);
+            }).catch((error) => {
+                console.error(error);
+            });
+        </script>
+    </body>
+</html>
